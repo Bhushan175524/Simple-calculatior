@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <title>Calculator</title>
-<meta name="claude:search" content="A simple calculator for addition, subtraction, multiplication and division with an equals button, clear and backspace. Tap or click the keys, or use the keyboard. Dark and light themes, compact single-card layout.">
+<meta name="claude:search" content="A simple calculator for addition, subtraction, multiplication and division with an equals button, clear and backspace. Tap or click the keys, or use the keyboard. Light orange theme, compact single-card layout.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
 :root{
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px);
   padding-bottom:env(safe-area-inset-bottom,0px);
-  --bg:#eef1f0; --body:#ffffff; --key:#e4e9e7; --key-t:#1c2624;
-  --op:#cfe3dc; --op-t:#0f4a3b; --eq:#0f6b54; --eq-t:#ffffff;
-  --fn:#f3dcd2; --fn-t:#7a2e14; --disp:#1c2624; --sub:#6b7a76;
+  --bg:#fff3e6; --body:#ffd9b0; --key:#fff3e4; --key-t:#3b2410;
+  --op:#ffbd7d; --op-t:#6b3200; --eq:#e8590c; --eq-t:#ffffff;
+  --fn:#f6c2a0; --fn-t:#8a2a0a; --disp:#3b2410; --sub:#8a5a2e;
   color-scheme:light;
 }
-@media (prefers-color-scheme: dark){
+@media not all{
   :root:not([data-theme="light"]){
     --bg:#111716; --body:#1a2220; --key:#27322f; --key-t:#e8efed;
     --op:#24433b; --op-t:#a9e2d0; --eq:#3fbf98; --eq-t:#08231c;
